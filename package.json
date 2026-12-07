@@ -1,0 +1,32 @@
+{
+  "name": "state-machine-kit",
+  "version": "1.0.0",
+  "description": "ESLint rules and a typed useMachine helper for explicit discriminated-union state machines in TypeScript/React repos",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "files": [
+    "install.mjs",
+    "lint-one-stage-value.mjs",
+    "useMachine.ts",
+    "README.md"
+  ],
+  "bin": {
+    "state-machine-kit-install": "./install.mjs"
+  },
+  "scripts": {
+    "check": "node --check install.mjs && node --check lint-one-stage-value.mjs",
+    "install:help": "node install.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
